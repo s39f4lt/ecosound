@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.cache/
+gradio_cached_examples/
+
+# Локальные настройки и секреты
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+.vscode/
+.idea/
+/.github/modernize/
